@@ -68,8 +68,6 @@ class SolutionElements:
                 result += 1
         
         return result
-                
-            
 
 
 if __name__ == '__main__':
