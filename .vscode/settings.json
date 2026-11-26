@@ -1,5 +1,6 @@
 {
     "python.defaultInterpreterPath": "/Users/SagarBhatt/Personal_Handson_Projects/FastAPI_Practice_Project/Fast-API-web-framework-practice/fastapi-venv/bin/python",
     "python.terminal.activateEnvironment": true,
-    "python.terminal.focusAfterLaunch": true
+    "python.terminal.focusAfterLaunch": true,
+    "python-envs.defaultEnvManager": "ms-python.python:venv"
 }

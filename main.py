@@ -7,10 +7,12 @@ from DTO.database_models import Base
 from database import engine
 from uuid import uuid4, UUID
 from controller.BookController import bookcontroller
+from controller.UserController import UserController
 
 app = FastAPI()
 
 app.include_router(bookcontroller)
+app.include_router(UserController)
 
 # products = [
 #     Product(id=uuid4(), name="A", description="DescA", price=1, quantity=10),
